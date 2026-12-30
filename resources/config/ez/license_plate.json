@@ -22,10 +22,10 @@
   },
   "models": {
     "det_cfg": {
-      "model_path": "../resources/model/ez/license_detection.ezb",
+      "model_path": "../resources/model/ez/plate_detector_1228.ezb",
       "preprocess": {
         "input_size": [
-          640,
+          768,
           448
         ],
         "engine": "hardware",
@@ -50,7 +50,7 @@
           32
         ],
         "input_size": [
-          640,
+          768,
           448
         ],
         "conf_threshold": 0.6,
@@ -60,7 +60,7 @@
       }
     },
     "rec_cfg": {
-      "model_path": "../resources/model/ez/license_recognizer.ezb",
+      "model_path": "../resources/model/ez/plate_recognizer_1228.ezb",
       "preprocess": {
         "input_size": [
           256,
