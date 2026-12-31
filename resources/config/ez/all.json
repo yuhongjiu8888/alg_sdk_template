@@ -51,7 +51,7 @@
   },
   "models": {
     "ssn_cfg": {
-      "model_path": "../resources/model/ez/speedlimit_detect_1228.ezb",
+      "model_path": "../resources/model/ez/speedlimit_detect_1230.ezb",
       "preprocess": {
         "input_size": [
           576,
@@ -85,7 +85,7 @@
       }
     },
     "cls_cfg": {
-      "model_path": "../resources/model/ez/speedlimit_classifier_1228.ezb",
+      "model_path": "../resources/model/ez/speedlimit_classifier_1230.ezb",
       "preprocess": {
         "input_size": [
           96,

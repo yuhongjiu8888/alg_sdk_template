@@ -206,15 +206,15 @@ elseif(ALG_SVP_BACKEND)
     endif()
     link_directories(${SVP_ACL_LIB_DIR} ${HISI_SECUREC_LIB_DIR})
     set(ALG_BACKEND_LIBS
-        libprotobuf-c.a
-        libss_mpi_sysmem.a
-        libsvp_acl.a
-        libsecurec.a
+        libprotobuf-c.so
+        libss_mpi_sysmem.so
+        libsvp_acl.so
+        libsecurec.so
     )
     if(ALG_SVP_CHIP STREQUAL "dv500")
         # DV500 的 libsvp_acl.a 未自带 KM/KLAD（ot_mpi_km_* / ot_mpi_klad_*），
         # 这些符号由随包的 libss_mpi_km.a 提供（CV610 的 acllib 没有此库）。
-        list(APPEND ALG_BACKEND_LIBS libss_mpi_km.a)
+        list(APPEND ALG_BACKEND_LIBS libss_mpi_km.so)
     endif()
     if(ALG_SVP_DYNAMIC_AIPP AND ALG_SVP_LIBYUV_FALLBACK)
         list(APPEND ALG_BACKEND_LIBS "${LIBYUV_ROOT}/lib/libyuv.a")
